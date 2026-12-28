@@ -214,7 +214,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Plasmin](https://github.com/ebastos/plasmin) - BitTorrent client with a CLI, background daemon, browser UI, Mainline DHT, and a qBittorrent-compatible Web API v2, written in Blood.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
 - [tahlil](https://github.com/AhmetSIRIM/tahlil) - Checks the Blood version and the locked packages of a project against advisories published on GitHub, and shows what the packages may do.
-- [Terminal Launcher MCP](https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp) - Experimental Blood MCP server for listing saved terminal sessions and opening them by name. Opening a session can execute its configured command and return terminal output to the agent.
+- [Terminal Launcher MCP](https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp) - Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which can execute configured commands and return terminal output to the agent.
 - [Urubu](https://github.com/ebastos/urubu) - Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.
 
 ## Examples & Demos
